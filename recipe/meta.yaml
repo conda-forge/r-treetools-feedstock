@@ -3,7 +3,7 @@
 
 package:
   name: r-treetools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9f28c0a8b9e2fa2dec0feb83008597434162c06ef238e19dc3fc5c31c323602e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
